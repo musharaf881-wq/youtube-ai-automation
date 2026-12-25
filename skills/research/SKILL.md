@@ -1,0 +1,2 @@
+# Research
+Find five current topics per channel, recording dated evidence and URLs. Score visual hook, audience fit, available lawful moving footage and originality. Avoid promising views. Select one and explain why.
