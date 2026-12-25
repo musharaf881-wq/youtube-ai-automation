@@ -1,0 +1,58 @@
+{
+  "food-globe": {
+    "name": "FOOD GLOBE",
+    "duration": 75,
+    "narration": "English, Indian male",
+    "captions": "English",
+    "hashtags": [
+      "FoodGlobe",
+      "StreetFood",
+      "GlobalFood",
+      "FoodCulture",
+      "FoodTravel",
+      "Cooking",
+      "FoodShorts",
+      "AmazingFood",
+      "TraditionalFood",
+      "FoodLovers",
+      "WorldCuisine",
+      "FoodDiscovery",
+      "FoodTechniques",
+      "FoodVideo",
+      "Foodie",
+      "CulinaryArts",
+      "FoodHistory",
+      "CookingProcess",
+      "FoodExperience",
+      "Shorts"
+    ]
+  },
+  "christmas-hacks": {
+    "name": "Christmas and New Year Hacks",
+    "duration": 75,
+    "narration": "English",
+    "captions": "English",
+    "hashtags": [
+      "ChristmasHacks",
+      "NewYearHacks",
+      "ChristmasDIY",
+      "HolidayDIY",
+      "GiftWrapping",
+      "ChristmasDecor",
+      "HolidayHacks",
+      "FestiveIdeas",
+      "DIYIdeas",
+      "ChristmasIdeas",
+      "NewYearIdeas",
+      "HolidayDecor",
+      "CraftIdeas",
+      "CreativeHacks",
+      "LifeHacks",
+      "DIYShorts",
+      "HolidayCrafts",
+      "FestiveDecor",
+      "CelebrationIdeas",
+      "Shorts"
+    ]
+  }
+}
